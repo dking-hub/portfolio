@@ -16,409 +16,223 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
   <script>
-    (function() {
-      var t = localStorage.getItem('theme');
-      if (t === 'light') { document.documentElement.setAttribute('data-theme', 'light'); }
-      else if (t === 'dark') { document.documentElement.setAttribute('data-theme', 'dark'); }
-      else if (t === 'system' || !t) {
-        if (window.matchMedia('(prefers-color-scheme: light)').matches) {
-          document.documentElement.setAttribute('data-theme', 'light');
-        } else {
-          document.documentElement.setAttribute('data-theme', 'dark');
-        }
-      }
+    (function(){
+      var t=localStorage.getItem('theme');
+      if(t==='light'){document.documentElement.setAttribute('data-theme','light');}
+      else if(t==='dark'){document.documentElement.setAttribute('data-theme','dark');}
+      else{if(window.matchMedia('(prefers-color-scheme: light)').matches){document.documentElement.setAttribute('data-theme','light');}else{document.documentElement.setAttribute('data-theme','dark');}}
     })();
   </script>
   <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    *{margin:0;padding:0;box-sizing:border-box;}
 
-    :root, [data-theme="dark"] {
-      --bg-primary: #050914;
-      --bg-secondary: #0B1630;
-      --bg-card: #0B1630;
-      --bg-nav: rgba(5, 9, 20, 0.92);
-      --text-primary: #F4F7FC;
-      --text-secondary: #AAB6CA;
-      --text-heading: #F4F7FC;
-      --accent-blue: #087BFF;
-      --accent-gold: #D9A52E;
-      --border-color: #243550;
-      --success: #22C55E;
-      --warning: #F59E0B;
-      --error: #EF4444;
-      --bubble-bg: rgba(11,22,48,0.85);
-      --bubble-border: rgba(8,123,255,0.25);
-      --card-shadow: 0 4px 16px rgba(0,0,0,0.4);
-      --hero-glow-1: rgba(8,123,255,0.04);
-      --hero-glow-2: rgba(217,165,46,0.02);
-      --hero-glow-3: rgba(8,123,255,0.03);
-      --mascot-glow-1: rgba(8,123,255,0.2);
-      --mascot-glow-2: rgba(8,123,255,0.08);
-      --mascot-shadow: rgba(0,0,0,0.4);
-      --avatar-glow-1: rgba(8,123,255,0.3);
-      --avatar-glow-2: rgba(0,0,0,0.5);
-      --bg-image-opacity: 0.06;
-      --circuits-opacity: 0.05;
+    :root,[data-theme="dark"]{
+      --bg-primary:#050914;--bg-card:#0B1630;--bg-nav:rgba(5,9,20,0.92);
+      --text-primary:#F4F7FC;--text-secondary:#AAB6CA;--text-heading:#F4F7FC;
+      --accent-blue:#087BFF;--accent-gold:#D9A52E;--border-color:#243550;
+      --success:#22C55E;--warning:#F59E0B;--error:#EF4444;
+      --bubble-bg:rgba(11,22,48,0.85);--bubble-border:rgba(8,123,255,0.25);
+      --card-shadow:0 4px 16px rgba(0,0,0,0.4);
+      --hero-glow-1:rgba(8,123,255,0.04);--hero-glow-2:rgba(217,165,46,0.02);--hero-glow-3:rgba(8,123,255,0.03);
+      --mascot-glow-1:rgba(8,123,255,0.2);--mascot-glow-2:rgba(8,123,255,0.08);--mascot-shadow:rgba(0,0,0,0.4);
+      --avatar-glow-1:rgba(8,123,255,0.3);--avatar-glow-2:rgba(0,0,0,0.5);
+      --bg-image-opacity:0.06;--circuits-opacity:0.05;
+    }
+    [data-theme="light"]{
+      --bg-primary:#F0F4F8;--bg-card:#FFFFFF;--bg-nav:rgba(240,244,248,0.95);
+      --text-primary:#1a2332;--text-secondary:#4a5568;--text-heading:#0B1630;
+      --accent-blue:#087BFF;--accent-gold:#B8860B;--border-color:#D1D9E6;
+      --success:#16A34A;--warning:#D97706;--error:#DC2626;
+      --bubble-bg:rgba(255,255,255,0.9);--bubble-border:rgba(8,123,255,0.3);
+      --card-shadow:0 4px 16px rgba(0,0,0,0.08);
+      --hero-glow-1:rgba(8,123,255,0.06);--hero-glow-2:rgba(217,165,46,0.04);--hero-glow-3:rgba(8,123,255,0.05);
+      --mascot-glow-1:rgba(8,123,255,0.15);--mascot-glow-2:rgba(8,123,255,0.06);--mascot-shadow:rgba(0,0,0,0.15);
+      --avatar-glow-1:rgba(8,123,255,0.2);--avatar-glow-2:rgba(0,0,0,0.15);
+      --bg-image-opacity:0.04;--circuits-opacity:0.03;
     }
 
-    [data-theme="light"] {
-      --bg-primary: #F0F4F8;
-      --bg-secondary: #FFFFFF;
-      --bg-card: #FFFFFF;
-      --bg-nav: rgba(240, 244, 248, 0.95);
-      --text-primary: #1a2332;
-      --text-secondary: #4a5568;
-      --text-heading: #0B1630;
-      --accent-blue: #087BFF;
-      --accent-gold: #B8860B;
-      --border-color: #D1D9E6;
-      --success: #16A34A;
-      --warning: #D97706;
-      --error: #DC2626;
-      --bubble-bg: rgba(255,255,255,0.9);
-      --bubble-border: rgba(8,123,255,0.3);
-      --card-shadow: 0 4px 16px rgba(0,0,0,0.08);
-      --hero-glow-1: rgba(8,123,255,0.06);
-      --hero-glow-2: rgba(217,165,46,0.04);
-      --hero-glow-3: rgba(8,123,255,0.05);
-      --mascot-glow-1: rgba(8,123,255,0.15);
-      --mascot-glow-2: rgba(8,123,255,0.06);
-      --mascot-shadow: rgba(0,0,0,0.15);
-      --avatar-glow-1: rgba(8,123,255,0.2);
-      --avatar-glow-2: rgba(0,0,0,0.15);
-      --bg-image-opacity: 0.04;
-      --circuits-opacity: 0.03;
+    html{scroll-behavior:smooth;scroll-padding-top:60px;}
+    body{font-family:'Inter',sans-serif;font-size:16px;line-height:1.7;color:var(--text-primary);background:var(--bg-primary);overflow-x:hidden;transition:background 0.3s ease,color 0.3s ease;}
+
+    @media(pointer:fine){.cursor-glow{position:fixed;width:200px;height:200px;border-radius:50%;background:radial-gradient(circle,var(--hero-glow-1) 0%,transparent 70%);pointer-events:none;z-index:9999;transform:translate(-50%,-50%);left:-500px;top:-500px;}}
+
+    .bg-layer{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-3;background:var(--bg-primary);transition:background 0.3s;}
+    .bg-image{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-3;background:url('background.jpg.png') center center;background-size:cover;opacity:var(--bg-image-opacity);}
+    .bg-circuits{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-2;opacity:var(--circuits-opacity);background-image:linear-gradient(rgba(8,123,255,0.3) 1px,transparent 1px),linear-gradient(90deg,rgba(8,123,255,0.3) 1px,transparent 1px);background-size:60px 60px;}
+    .bg-glow{position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;background:radial-gradient(ellipse at 50% 20%,var(--hero-glow-1) 0%,transparent 50%),radial-gradient(ellipse at 20% 80%,var(--hero-glow-2) 0%,transparent 40%),radial-gradient(ellipse at 80% 60%,var(--hero-glow-3) 0%,transparent 40%);}
+
+    .navbar{position:fixed;top:0;left:0;right:0;z-index:1000;display:flex;align-items:center;justify-content:space-between;padding:14px 32px;background:var(--bg-nav);backdrop-filter:blur(10px);border-bottom:1px solid var(--border-color);transition:background 0.3s;}
+    .nav-left{display:flex;align-items:center;gap:24px;}
+    .nav-brand{font-family:'Poppins',sans-serif;font-size:0.85em;font-weight:700;letter-spacing:2px;color:var(--accent-gold);text-decoration:none;}
+    .nav-links{display:flex;gap:20px;}
+    .nav-links a{color:var(--text-secondary);text-decoration:none;font-size:0.85em;font-weight:500;transition:color 0.2s;}
+    .nav-links a:hover,.nav-links a:focus{color:var(--accent-blue);}
+    .nav-links a:focus{outline:2px solid var(--accent-blue);outline-offset:4px;border-radius:2px;}
+
+    .theme-switcher{display:flex;gap:4px;background:var(--bg-card);border:1px solid var(--border-color);border-radius:6px;padding:3px;}
+    .theme-btn{background:none;border:none;cursor:pointer;padding:4px 8px;border-radius:4px;font-size:0.75em;font-weight:500;color:var(--text-secondary);transition:all 0.2s;}
+    .theme-btn:hover{color:var(--accent-blue);}
+    .theme-btn.active{background:var(--accent-blue);color:#fff;}
+    .theme-btn:focus{outline:2px solid var(--accent-blue);outline-offset:2px;}
+
+    .chapter-label{font-family:'JetBrains Mono',monospace;font-size:0.7em;letter-spacing:3px;color:var(--accent-gold);text-transform:uppercase;margin-bottom:8px;opacity:0.8;}
+    .chapter-divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:50px auto;max-width:200px;}
+    .chapter-divider::before,.chapter-divider::after{content:'';flex:1;height:1px;background:var(--border-color);}
+    .chapter-divider span{width:6px;height:6px;background:var(--accent-gold);transform:rotate(45deg);opacity:0.6;}
+    .transition-text{text-align:center;color:var(--text-secondary);font-size:0.88em;font-style:italic;max-width:500px;margin:0 auto 40px;opacity:0.7;line-height:1.6;}
+
+    .hero{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:80px 24px 60px;text-align:center;}
+    .mascot-wrap{position:relative;margin-bottom:28px;}
+    .mascot{width:160px;height:160px;object-fit:cover;border-radius:50%;border:4px solid var(--accent-gold);box-shadow:0 0 40px var(--mascot-glow-1),0 0 80px var(--mascot-glow-2),0 12px 40px var(--mascot-shadow);animation:premium-float 5s ease-in-out infinite;}
+    @keyframes premium-float{
+      0%,100%{transform:translateY(0) scale(1);box-shadow:0 0 40px var(--mascot-glow-1),0 0 80px var(--mascot-glow-2),0 12px 40px var(--mascot-shadow);}
+      25%{transform:translateY(-10px) scale(1.01);box-shadow:0 0 50px var(--mascot-glow-1),0 0 100px var(--mascot-glow-2),0 20px 50px var(--mascot-shadow);}
+      50%{transform:translateY(-16px) scale(1.02);box-shadow:0 0 60px var(--mascot-glow-1),0 0 120px var(--mascot-glow-2),0 28px 60px var(--mascot-shadow);}
+      75%{transform:translateY(-10px) scale(1.01);box-shadow:0 0 50px var(--mascot-glow-1),0 0 100px var(--mascot-glow-2),0 20px 50px var(--mascot-shadow);}
+    }
+    .hero-brand{font-family:'Poppins',sans-serif;font-size:0.85em;letter-spacing:3px;color:var(--accent-gold);font-weight:600;margin-bottom:10px;}
+    .hero-headline{font-family:'Poppins',sans-serif;font-size:2.2em;font-weight:700;color:var(--text-heading);margin-bottom:16px;line-height:1.3;}
+    .hero-intro{max-width:600px;color:var(--text-secondary);font-size:0.95em;line-height:1.8;margin-bottom:20px;}
+    .hero-direction{font-family:'JetBrains Mono',monospace;font-size:0.8em;color:var(--accent-blue);margin-bottom:24px;letter-spacing:1px;}
+    .hero-actions{display:flex;gap:16px;flex-wrap:wrap;justify-content:center;}
+    .btn-primary{display:inline-flex;align-items:center;gap:8px;background:var(--accent-blue);color:#fff;padding:12px 28px;border-radius:6px;font-size:0.9em;font-weight:600;text-decoration:none;transition:all 0.2s;}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 4px 20px rgba(8,123,255,0.3);}
+    .btn-secondary{display:inline-flex;align-items:center;gap:8px;background:transparent;color:var(--accent-gold);padding:12px 28px;border-radius:6px;font-size:0.9em;font-weight:600;text-decoration:none;border:1px solid var(--accent-gold);transition:all 0.2s;}
+    .btn-secondary:hover{background:rgba(217,165,46,0.1);transform:translateY(-2px);}
+    .hero-philosophy{font-family:'Poppins',sans-serif;font-size:0.8em;letter-spacing:2px;color:var(--accent-gold);font-weight:500;margin-top:30px;}
+
+    .kingdom-title{font-family:'Poppins',sans-serif;font-size:1em;letter-spacing:2px;color:var(--text-secondary);margin-bottom:24px;text-align:center;padding:0 24px;}
+    .kingdom{position:relative;max-width:800px;margin:0 auto 50px;padding:20px 24px;min-height:320px;}
+    .bubble{position:absolute;display:flex;align-items:center;justify-content:center;padding:10px 16px;border-radius:24px;font-size:0.78em;font-weight:500;font-family:'Inter',sans-serif;text-decoration:none;white-space:nowrap;color:var(--text-secondary);background:var(--bubble-bg);border:1px solid var(--bubble-border);backdrop-filter:blur(4px);transition:all 0.3s ease;cursor:pointer;}
+    .bubble:hover,.bubble:focus{border-color:var(--accent-gold);color:var(--accent-gold);box-shadow:0 0 16px rgba(217,165,46,0.15),0 0 30px rgba(8,123,255,0.08);transform:scale(1.08);outline:none;}
+    .bubble .bubble-desc{display:none;position:absolute;bottom:calc(100% + 8px);left:50%;transform:translateX(-50%);background:var(--bg-card);border:1px solid var(--border-color);border-radius:6px;padding:8px 12px;font-size:0.85em;color:var(--text-secondary);white-space:nowrap;pointer-events:none;}
+    .bubble:hover .bubble-desc,.bubble:focus .bubble-desc{display:block;}
+    .bubble:nth-child(1){top:5%;left:5%;animation:drift-a 9s ease-in-out infinite;}
+    .bubble:nth-child(2){top:2%;right:15%;animation:drift-b 10s ease-in-out infinite;}
+    .bubble:nth-child(3){top:20%;left:2%;animation:drift-c 8s ease-in-out infinite;}
+    .bubble:nth-child(4){top:15%;right:5%;animation:drift-a 11s ease-in-out infinite;}
+    .bubble:nth-child(5){top:40%;left:8%;animation:drift-b 9.5s ease-in-out infinite;}
+    .bubble:nth-child(6){top:38%;right:8%;animation:drift-c 10.5s ease-in-out infinite;}
+    .bubble:nth-child(7){top:58%;left:3%;animation:drift-a 8.5s ease-in-out infinite;}
+    .bubble:nth-child(8){top:55%;right:3%;animation:drift-b 9s ease-in-out infinite;}
+    .bubble:nth-child(9){top:72%;left:12%;animation:drift-c 10s ease-in-out infinite;}
+    .bubble:nth-child(10){top:70%;right:10%;animation:drift-a 11.5s ease-in-out infinite;}
+    .bubble:nth-child(11){top:85%;left:5%;animation:drift-b 8s ease-in-out infinite;}
+    .bubble:nth-child(12){top:88%;right:5%;animation:drift-c 9.5s ease-in-out infinite;}
+    @keyframes drift-a{0%,100%{transform:translate(0,0)}50%{transform:translate(3px,-5px)}}
+    @keyframes drift-b{0%,100%{transform:translate(0,0)}50%{transform:translate(-4px,4px)}}
+    @keyframes drift-c{0%,100%{transform:translate(0,0)}50%{transform:translate(2px,6px)}}
+
+    .fade-section{opacity:0;transform:translateY(20px);transition:opacity 0.6s ease,transform 0.6s ease;}
+    .fade-section.visible{opacity:1;transform:translateY(0);}
+
+    .main{max-width:800px;margin:0 auto;padding:0 32px 50px;}
+    .profile-header{display:flex;align-items:flex-end;gap:20px;flex-wrap:wrap;margin-bottom:30px;}
+    .profile-header img{width:100px;height:100px;border-radius:50%;object-fit:cover;border:3px solid var(--accent-gold);box-shadow:var(--card-shadow);}
+    .profile-info h1{font-family:'Poppins',sans-serif;font-size:1.6em;color:var(--text-heading);margin-bottom:4px;}
+    .profile-info .crown{color:var(--accent-gold);}
+    .profile-info p{color:var(--text-secondary);font-size:0.9em;margin:3px 0;}
+    .tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;}
+    .tag{background:var(--bg-card);color:var(--text-secondary);padding:3px 10px;border-radius:4px;font-size:0.8em;border:1px solid var(--border-color);}
+    .tag.brand{color:var(--accent-gold);font-weight:600;}
+
+    h2{font-family:'Poppins',sans-serif;font-size:1.5em;color:var(--accent-gold);border-bottom:1px solid var(--border-color);padding-bottom:8px;margin-top:48px;margin-bottom:20px;}
+    h3{font-family:'Poppins',sans-serif;font-size:1.05em;color:var(--text-heading);margin-bottom:8px;}
+
+    .card{background:var(--bg-card);padding:22px;border-radius:8px;margin:14px 0;border:1px solid var(--border-color);box-shadow:var(--card-shadow);transition:background 0.3s;}
+    .card h3{margin-top:0;}
+    .card p{color:var(--text-secondary);font-size:0.95em;}
+    .card p strong{color:var(--text-primary);}
+    .status-demo{color:var(--success);font-size:0.8em;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;font-weight:500;}
+    .status-dev{color:var(--warning);font-size:0.8em;text-transform:uppercase;letter-spacing:1px;margin-bottom:6px;font-weight:500;}
+    .milestone{color:var(--success);font-size:0.85em;margin-top:10px;font-family:'JetBrains Mono',monospace;}
+
+    a{color:var(--accent-blue);text-decoration:none;transition:color 0.2s;}
+    a:hover,a:focus{color:var(--accent-gold);}
+    a:focus{outline:2px solid var(--accent-blue);outline-offset:2px;border-radius:2px;}
+    .project-links{margin-top:12px;display:flex;gap:16px;flex-wrap:wrap;}
+    .project-links a{font-size:0.9em;font-weight:500;}
+
+    details{background:var(--bg-card);border-radius:8px;margin:14px 0;border:1px solid var(--border-color);}
+    details summary{padding:16px 22px;cursor:pointer;color:var(--text-primary);font-weight:600;font-family:'Poppins',sans-serif;font-size:0.95em;}
+    details summary:hover{color:var(--accent-blue);}
+    details summary:focus{outline:2px solid var(--accent-blue);outline-offset:-2px;}
+    details[open] summary{border-bottom:1px solid var(--border-color);}
+    details .detail-content{padding:18px 22px;}
+    details .detail-content p{color:var(--text-secondary);font-size:0.93em;margin:8px 0;}
+    details .detail-content h3{margin-top:14px;}
+    details .detail-content ul{margin:8px 0;padding-left:20px;}
+    details .detail-content li{color:var(--text-secondary);font-size:0.93em;margin:4px 0;}
+    .date{color:var(--text-secondary);font-size:0.85em;font-family:'JetBrains Mono',monospace;}
+
+    .tools-section p{color:var(--text-secondary);font-size:0.95em;margin:8px 0;}
+    .tools-section strong{color:var(--text-primary);}
+    .tools-section code{font-family:'JetBrains Mono',monospace;font-size:0.9em;color:var(--accent-blue);}
+
+    .socials{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;}
+    .socials a{display:inline-flex;align-items:center;gap:6px;background:var(--bg-card);color:var(--text-secondary);padding:8px 16px;border-radius:6px;font-size:0.85em;border:1px solid var(--border-color);transition:all 0.2s;}
+    .socials a:hover{color:var(--accent-gold);border-color:var(--accent-gold);}
+    .socials a:focus{outline:2px solid var(--accent-blue);outline-offset:2px;}
+    .socials a svg{width:16px;height:16px;fill:currentColor;}
+
+    .floating-avatar{position:fixed;bottom:24px;right:24px;width:56px;height:56px;border-radius:50%;object-fit:cover;border:3px solid var(--accent-gold);box-shadow:0 0 20px var(--avatar-glow-1),0 4px 16px var(--avatar-glow-2);z-index:999;animation:avatar-pulse 4s ease-in-out infinite;}
+    @keyframes avatar-pulse{0%,100%{box-shadow:0 0 20px var(--avatar-glow-1),0 4px 16px var(--avatar-glow-2);}50%{box-shadow:0 0 30px var(--avatar-glow-1),0 0 60px rgba(217,165,46,0.1),0 4px 16px var(--avatar-glow-2);}}
+
+    .footer{margin-top:60px;padding-top:24px;border-top:1px solid var(--border-color);text-align:center;}
+    .footer .brand-name{font-family:'Poppins',sans-serif;color:var(--accent-gold);font-weight:700;letter-spacing:2px;font-size:0.9em;}
+    .footer .tagline{color:var(--text-secondary);font-size:0.85em;margin-top:6px;font-style:italic;}
+
+    @media(prefers-reduced-motion:reduce){
+      .mascot,.bubble,.floating-avatar{animation:none !important;}
+      html{scroll-behavior:auto;}
+      .fade-section{opacity:1;transform:none;transition:none;}
+      .cursor-glow{display:none;}
     }
 
-    html { scroll-behavior: smooth; scroll-padding-top: 60px; }
-
-    body {
-      font-family: 'Inter', sans-serif;
-      font-size: 16px;
-      line-height: 1.7;
-      color: var(--text-primary);
-      background: var(--bg-primary);
-      overflow-x: hidden;
-      transition: background 0.3s ease, color 0.3s ease;
-    }
-
-    /* CURSOR GLOW */
-    @media (pointer: fine) {
-      .cursor-glow {
-        position: fixed;
-        width: 200px; height: 200px;
-        border-radius: 50%;
-        background: radial-gradient(circle, var(--hero-glow-1) 0%, transparent 70%);
-        pointer-events: none;
-        z-index: 9999;
-        transform: translate(-50%, -50%);
-        left: -500px; top: -500px;
-      }
-    }
-
-    /* BACKGROUND */
-    .bg-layer { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -3; background: var(--bg-primary); transition: background 0.3s; }
-    .bg-image { position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -3; background: url('background.jpg.png') center center; background-size: cover; opacity: var(--bg-image-opacity); }
-    .bg-circuits {
-      position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -2; opacity: var(--circuits-opacity);
-      background-image:
-        linear-gradient(rgba(8,123,255,0.3) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(8,123,255,0.3) 1px, transparent 1px);
-      background-size: 60px 60px;
-    }
-    .bg-glow {
-      position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: -1;
-      background:
-        radial-gradient(ellipse at 50% 20%, var(--hero-glow-1) 0%, transparent 50%),
-        radial-gradient(ellipse at 20% 80%, var(--hero-glow-2) 0%, transparent 40%),
-        radial-gradient(ellipse at 80% 60%, var(--hero-glow-3) 0%, transparent 40%);
-    }
-
-    /* NAVBAR */
-    .navbar {
-      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
-      display: flex; align-items: center; justify-content: space-between;
-      padding: 14px 32px;
-      background: var(--bg-nav);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--border-color);
-      transition: background 0.3s;
-    }
-    .nav-left { display: flex; align-items: center; gap: 24px; }
-    .nav-brand { font-family: 'Poppins', sans-serif; font-size: 0.85em; font-weight: 700; letter-spacing: 2px; color: var(--accent-gold); text-decoration: none; }
-    .nav-links { display: flex; gap: 20px; }
-    .nav-links a { color: var(--text-secondary); text-decoration: none; font-size: 0.85em; font-weight: 500; transition: color 0.2s; }
-    .nav-links a:hover, .nav-links a:focus { color: var(--accent-blue); }
-    .nav-links a:focus { outline: 2px solid var(--accent-blue); outline-offset: 4px; border-radius: 2px; }
-
-    /* THEME SWITCHER */
-    .theme-switcher { display: flex; gap: 4px; background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 6px; padding: 3px; }
-    .theme-btn {
-      background: none; border: none; cursor: pointer;
-      padding: 4px 8px; border-radius: 4px;
-      font-size: 0.75em; font-weight: 500;
-      color: var(--text-secondary);
-      transition: all 0.2s;
-    }
-    .theme-btn:hover { color: var(--accent-blue); }
-    .theme-btn.active { background: var(--accent-blue); color: #fff; }
-    .theme-btn:focus { outline: 2px solid var(--accent-blue); outline-offset: 2px; }
-
-    /* ===== CHAPTER SYSTEM ===== */
-    .chapter-label {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.7em;
-      letter-spacing: 3px;
-      color: var(--accent-gold);
-      text-transform: uppercase;
-      margin-bottom: 8px;
-      opacity: 0.8;
-    }
-    .chapter-divider {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      margin: 50px auto;
-      max-width: 200px;
-    }
-    .chapter-divider::before,
-    .chapter-divider::after {
-      content: '';
-      flex: 1;
-      height: 1px;
-      background: var(--border-color);
-    }
-    .chapter-divider span {
-      width: 6px; height: 6px;
-      background: var(--accent-gold);
-      transform: rotate(45deg);
-      opacity: 0.6;
-    }
-    .transition-text {
-      text-align: center;
-      color: var(--text-secondary);
-      font-size: 0.88em;
-      font-style: italic;
-      max-width: 500px;
-      margin: 0 auto 40px;
-      opacity: 0.7;
-      line-height: 1.6;
-    }
-
-    /* HERO */
-    .hero {
-      position: relative; min-height: 100vh;
-      display: flex; flex-direction: column;
-      align-items: center; justify-content: center;
-      padding: 80px 24px 60px; text-align: center;
-    }
-    .mascot-wrap { position: relative; margin-bottom: 28px; }
-    .mascot {
-      width: 160px; height: 160px; object-fit: cover;
-      border-radius: 50%; border: 4px solid var(--accent-gold);
-      box-shadow: 0 0 40px var(--mascot-glow-1), 0 0 80px var(--mascot-glow-2), 0 12px 40px var(--mascot-shadow);
-      animation: premium-float 5s ease-in-out infinite;
-    }
-    @keyframes premium-float {
-      0%, 100% { transform: translateY(0) scale(1); box-shadow: 0 0 40px var(--mascot-glow-1), 0 0 80px var(--mascot-glow-2), 0 12px 40px var(--mascot-shadow); }
-      25% { transform: translateY(-10px) scale(1.01); box-shadow: 0 0 50px var(--mascot-glow-1), 0 0 100px var(--mascot-glow-2), 0 20px 50px var(--mascot-shadow); }
-      50% { transform: translateY(-16px) scale(1.02); box-shadow: 0 0 60px var(--mascot-glow-1), 0 0 120px var(--mascot-glow-2), 0 28px 60px var(--mascot-shadow); }
-      75% { transform: translateY(-10px) scale(1.01); box-shadow: 0 0 50px var(--mascot-glow-1), 0 0 100px var(--mascot-glow-2), 0 20px 50px var(--mascot-shadow); }
-    }
-    .hero-brand { font-family: 'Poppins', sans-serif; font-size: 0.85em; letter-spacing: 3px; color: var(--accent-gold); font-weight: 600; margin-bottom: 10px; }
-    .hero-headline { font-family: 'Poppins', sans-serif; font-size: 2.2em; font-weight: 700; color: var(--text-heading); margin-bottom: 16px; line-height: 1.3; }
-    .hero-intro { max-width: 600px; color: var(--text-secondary); font-size: 0.95em; line-height: 1.8; margin-bottom: 20px; }
-    .hero-direction { font-family: 'JetBrains Mono', monospace; font-size: 0.8em; color: var(--accent-blue); margin-bottom: 24px; letter-spacing: 1px; }
-    .hero-actions { display: flex; gap: 16px; flex-wrap: wrap; justify-content: center; }
-    .btn-primary {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: var(--accent-blue); color: #fff;
-      padding: 12px 28px; border-radius: 6px;
-      font-size: 0.9em; font-weight: 600; text-decoration: none;
-      transition: all 0.2s;
-    }
-    .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 4px 20px rgba(8,123,255,0.3); }
-    .btn-secondary {
-      display: inline-flex; align-items: center; gap: 8px;
-      background: transparent; color: var(--accent-gold);
-      padding: 12px 28px; border-radius: 6px;
-      font-size: 0.9em; font-weight: 600; text-decoration: none;
-      border: 1px solid var(--accent-gold);
-      transition: all 0.2s;
-    }
-    .btn-secondary:hover { background: rgba(217,165,46,0.1); transform: translateY(-2px); }
-    .hero-philosophy { font-family: 'Poppins', sans-serif; font-size: 0.8em; letter-spacing: 2px; color: var(--accent-gold); font-weight: 500; margin-top: 30px; }
-
-    /* KINGDOM BUBBLES */
-    .kingdom-title { font-family: 'Poppins', sans-serif; font-size: 1em; letter-spacing: 2px; color: var(--text-secondary); margin-bottom: 24px; text-align: center; padding: 0 24px; }
-    .kingdom { position: relative; max-width: 800px; margin: 0 auto 50px; padding: 20px 24px; min-height: 320px; }
-    .bubble {
-      position: absolute; display: flex; align-items: center; justify-content: center;
-      padding: 10px 16px; border-radius: 24px;
-      font-size: 0.78em; font-weight: 500; font-family: 'Inter', sans-serif;
-      text-decoration: none; white-space: nowrap;
-      color: var(--text-secondary); background: var(--bubble-bg);
-      border: 1px solid var(--bubble-border);
-      backdrop-filter: blur(4px);
-      transition: all 0.3s ease; cursor: pointer;
-    }
-    .bubble:hover, .bubble:focus {
-      border-color: var(--accent-gold); color: var(--accent-gold);
-      box-shadow: 0 0 16px rgba(217,165,46,0.15), 0 0 30px rgba(8,123,255,0.08);
-      transform: scale(1.08); outline: none;
-    }
-    .bubble .bubble-desc {
-      display: none; position: absolute; bottom: calc(100% + 8px); left: 50%; transform: translateX(-50%);
-      background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 6px;
-      padding: 8px 12px; font-size: 0.85em; color: var(--text-secondary); white-space: nowrap; pointer-events: none;
-    }
-    .bubble:hover .bubble-desc, .bubble:focus .bubble-desc { display: block; }
-    .bubble:nth-child(1)  { top: 5%; left: 5%; animation: drift-a 9s ease-in-out infinite; }
-    .bubble:nth-child(2)  { top: 2%; right: 15%; animation: drift-b 10s ease-in-out infinite; }
-    .bubble:nth-child(3)  { top: 20%; left: 2%; animation: drift-c 8s ease-in-out infinite; }
-    .bubble:nth-child(4)  { top: 15%; right: 5%; animation: drift-a 11s ease-in-out infinite; }
-    .bubble:nth-child(5)  { top: 40%; left: 8%; animation: drift-b 9.5s ease-in-out infinite; }
-    .bubble:nth-child(6)  { top: 38%; right: 8%; animation: drift-c 10.5s ease-in-out infinite; }
-    .bubble:nth-child(7)  { top: 58%; left: 3%; animation: drift-a 8.5s ease-in-out infinite; }
-    .bubble:nth-child(8)  { top: 55%; right: 3%; animation: drift-b 9s ease-in-out infinite; }
-    .bubble:nth-child(9)  { top: 72%; left: 12%; animation: drift-c 10s ease-in-out infinite; }
-    .bubble:nth-child(10) { top: 70%; right: 10%; animation: drift-a 11.5s ease-in-out infinite; }
-    .bubble:nth-child(11) { top: 85%; left: 5%; animation: drift-b 8s ease-in-out infinite; }
-    .bubble:nth-child(12) { top: 88%; right: 5%; animation: drift-c 9.5s ease-in-out infinite; }
-    @keyframes drift-a { 0%,100%{transform:translate(0,0)} 50%{transform:translate(3px,-5px)} }
-    @keyframes drift-b { 0%,100%{transform:translate(0,0)} 50%{transform:translate(-4px,4px)} }
-    @keyframes drift-c { 0%,100%{transform:translate(0,0)} 50%{transform:translate(2px,6px)} }
-
-    /* SCROLL FADE-IN */
-    .fade-section { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
-    .fade-section.visible { opacity: 1; transform: translateY(0); }
-
-    /* MAIN CONTENT */
-    .main { max-width: 800px; margin: 0 auto; padding: 0 32px 50px; }
-    .profile-header { display: flex; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 30px; }
-    .profile-header img { width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid var(--accent-gold); box-shadow: var(--card-shadow); }
-    .profile-info h1 { font-family: 'Poppins', sans-serif; font-size: 1.6em; color: var(--text-heading); margin-bottom: 4px; }
-    .profile-info .crown { color: var(--accent-gold); }
-    .profile-info p { color: var(--text-secondary); font-size: 0.9em; margin: 3px 0; }
-    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
-    .tag { background: var(--bg-card); color: var(--text-secondary); padding: 3px 10px; border-radius: 4px; font-size: 0.8em; border: 1px solid var(--border-color); }
-    .tag.brand { color: var(--accent-gold); font-weight: 600; }
-
-    h2 { font-family: 'Poppins', sans-serif; font-size: 1.5em; color: var(--accent-gold); border-bottom: 1px solid var(--border-color); padding-bottom: 8px; margin-top: 48px; margin-bottom: 20px; }
-    h3 { font-family: 'Poppins', sans-serif; font-size: 1.05em; color: var(--text-heading); margin-bottom: 8px; }
-
-    .card { background: var(--bg-card); padding: 22px; border-radius: 8px; margin: 14px 0; border: 1px solid var(--border-color); box-shadow: var(--card-shadow); transition: background 0.3s; }
-    .card h3 { margin-top: 0; }
-    .card p { color: var(--text-secondary); font-size: 0.95em; }
-    .card p strong { color: var(--text-primary); }
-    .status-demo { color: var(--success); font-size: 0.8em; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; font-weight: 500; }
-    .status-dev { color: var(--warning); font-size: 0.8em; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; font-weight: 500; }
-    .milestone { color: var(--success); font-size: 0.85em; margin-top: 10px; font-family: 'JetBrains Mono', monospace; }
-
-    a { color: var(--accent-blue); text-decoration: none; transition: color 0.2s; }
-    a:hover, a:focus { color: var(--accent-gold); }
-    a:focus { outline: 2px solid var(--accent-blue); outline-offset: 2px; border-radius: 2px; }
-    .project-links { margin-top: 12px; display: flex; gap: 16px; flex-wrap: wrap; }
-    .project-links a { font-size: 0.9em; font-weight: 500; }
-
-    details { background: var(--bg-card); border-radius: 8px; margin: 14px 0; border: 1px solid var(--border-color); }
-    details summary { padding: 16px 22px; cursor: pointer; color: var(--text-primary); font-weight: 600; font-family: 'Poppins', sans-serif; font-size: 0.95em; }
-    details summary:hover { color: var(--accent-blue); }
-    details summary:focus { outline: 2px solid var(--accent-blue); outline-offset: -2px; }
-    details[open] summary { border-bottom: 1px solid var(--border-color); }
-    details .detail-content { padding: 18px 22px; }
-    details .detail-content p { color: var(--text-secondary); font-size: 0.93em; margin: 8px 0; }
-    details .detail-content h3 { margin-top: 14px; }
-    details .detail-content ul { margin: 8px 0; padding-left: 20px; }
-    details .detail-content li { color: var(--text-secondary); font-size: 0.93em; margin: 4px 0; }
-    .date { color: var(--text-secondary); font-size: 0.85em; font-family: 'JetBrains Mono', monospace; }
-
-    .tools-section p { color: var(--text-secondary); font-size: 0.95em; margin: 8px 0; }
-    .tools-section strong { color: var(--text-primary); }
-    .tools-section code { font-family: 'JetBrains Mono', monospace; font-size: 0.9em; color: var(--accent-blue); }
-
-    .socials { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
-    .socials a { display: inline-flex; align-items: center; gap: 6px; background: var(--bg-card); color: var(--text-secondary); padding: 8px 16px; border-radius: 6px; font-size: 0.85em; border: 1px solid var(--border-color); transition: all 0.2s; }
-    .socials a:hover { color: var(--accent-gold); border-color: var(--accent-gold); }
-    .socials a:focus { outline: 2px solid var(--accent-blue); outline-offset: 2px; }
-    .socials a svg { width: 16px; height: 16px; fill: currentColor; }
-
-    /* FLOATING AVATAR */
-    .floating-avatar {
-      position: fixed; bottom: 24px; right: 24px;
-      width: 56px; height: 56px; border-radius: 50%;
-      object-fit: cover; border: 3px solid var(--accent-gold);
-      box-shadow: 0 0 20px var(--avatar-glow-1), 0 4px 16px var(--avatar-glow-2);
-      z-index: 999;
-      animation: avatar-pulse 4s ease-in-out infinite;
-    }
-    @keyframes avatar-pulse {
-      0%, 100% { box-shadow: 0 0 20px var(--avatar-glow-1), 0 4px 16px var(--avatar-glow-2); }
-      50% { box-shadow: 0 0 30px var(--avatar-glow-1), 0 0 60px rgba(217,165,46,0.1), 0 4px 16px var(--avatar-glow-2); }
-    }
-
-    /* FOOTER */
-    .footer { margin-top: 60px; padding-top: 24px; border-top: 1px solid var(--border-color); text-align: center; }
-    .footer .brand-name { font-family: 'Poppins', sans-serif; color: var(--accent-gold); font-weight: 700; letter-spacing: 2px; font-size: 0.9em; }
-    .footer .tagline { color: var(--text-secondary); font-size: 0.85em; margin-top: 6px; font-style: italic; }
-
-    /* REDUCED MOTION */
-    @media (prefers-reduced-motion: reduce) {
-      .mascot, .bubble, .floating-avatar { animation: none !important; }
-      html { scroll-behavior: auto; }
-      .fade-section { opacity: 1; transform: none; transition: none; }
-      .cursor-glow { display: none; }
-    }
-
-    /* RESPONSIVE */
-    @media (max-width: 700px) {
-      .navbar { padding: 12px 16px; flex-wrap: wrap; gap: 10px; }
-      .nav-left { gap: 12px; }
-      .nav-links { gap: 12px; }
-      .nav-links a { font-size: 0.75em; }
-      .nav-brand { font-size: 0.75em; }
-      .theme-switcher { order: 3; }
-      .hero { min-height: 90vh; padding: 60px 16px 40px; }
-      .mascot { width: 120px; height: 120px; }
-      .hero-headline { font-size: 1.5em; }
-      .hero-intro { font-size: 0.88em; }
-      .kingdom { min-height: 350px; padding: 16px 12px; }
-      .bubble { font-size: 0.68em; padding: 7px 10px; }
-      .bubble:nth-child(1)  { top: 3%; left: 2%; }
-      .bubble:nth-child(2)  { top: 2%; right: 2%; }
-      .bubble:nth-child(3)  { top: 18%; left: 1%; }
-      .bubble:nth-child(4)  { top: 16%; right: 1%; }
-      .bubble:nth-child(5)  { top: 34%; left: 3%; }
-      .bubble:nth-child(6)  { top: 33%; right: 3%; }
-      .bubble:nth-child(7)  { top: 50%; left: 1%; }
-      .bubble:nth-child(8)  { top: 49%; right: 1%; }
-      .bubble:nth-child(9)  { top: 65%; left: 5%; }
-      .bubble:nth-child(10) { top: 64%; right: 5%; }
-      .bubble:nth-child(11) { top: 80%; left: 2%; }
-      .bubble:nth-child(12) { top: 82%; right: 2%; }
-      .main { padding: 0 16px 40px; }
-      h2 { font-size: 1.3em; margin-top: 36px; }
-      .profile-header { flex-direction: column; align-items: center; text-align: center; }
-      .profile-info h1 { font-size: 1.3em; }
-      .floating-avatar { width: 44px; height: 44px; bottom: 16px; right: 16px; }
-      .hero-actions { flex-direction: column; align-items: center; }
-      .chapter-label { font-size: 0.6em; }
-      .transition-text { font-size: 0.82em; }
+    @media(max-width:700px){
+      .navbar{padding:12px 16px;flex-wrap:wrap;gap:10px;}
+      .nav-left{gap:12px;}
+      .nav-links{gap:12px;}
+      .nav-links a{font-size:0.75em;}
+      .nav-brand{font-size:0.75em;}
+      .theme-switcher{order:3;}
+      .hero{min-height:90vh;padding:60px 16px 40px;}
+      .mascot{width:120px;height:120px;}
+      .hero-headline{font-size:1.5em;}
+      .hero-intro{font-size:0.88em;}
+      .kingdom{min-height:350px;padding:16px 12px;}
+      .bubble{font-size:0.68em;padding:7px 10px;}
+      .bubble:nth-child(1){top:3%;left:2%;}
+      .bubble:nth-child(2){top:2%;right:2%;}
+      .bubble:nth-child(3){top:18%;left:1%;}
+      .bubble:nth-child(4){top:16%;right:1%;}
+      .bubble:nth-child(5){top:34%;left:3%;}
+      .bubble:nth-child(6){top:33%;right:3%;}
+      .bubble:nth-child(7){top:50%;left:1%;}
+      .bubble:nth-child(8){top:49%;right:1%;}
+      .bubble:nth-child(9){top:65%;left:5%;}
+      .bubble:nth-child(10){top:64%;right:5%;}
+      .bubble:nth-child(11){top:80%;left:2%;}
+      .bubble:nth-child(12){top:82%;right:2%;}
+      .main{padding:0 16px 40px;}
+      h2{font-size:1.3em;margin-top:36px;}
+      .profile-header{flex-direction:column;align-items:center;text-align:center;}
+      .profile-info h1{font-size:1.3em;}
+      .floating-avatar{width:44px;height:44px;bottom:16px;right:16px;}
+      .hero-actions{flex-direction:column;align-items:center;}
+      .chapter-label{font-size:0.6em;}
+      .transition-text{font-size:0.82em;}
     }
   </style>
 </head>
 <body>
 
   <div class="cursor-glow" id="cursorGlow"></div>
-
-  <!-- BACKGROUND -->
   <div class="bg-layer"></div>
   <div class="bg-image"></div>
   <div class="bg-circuits"></div>
   <div class="bg-glow"></div>
 
-  <!-- NAVBAR -->
   <nav class="navbar" aria-label="Main navigation">
     <div class="nav-left">
       <a href="#home" class="nav-brand">♛ THEKINGGUYHACKS</a>
@@ -437,7 +251,7 @@
     </div>
   </nav>
 
-  <!-- ===== CHAPTER 01 — THE IDENTITY (HERO) ===== -->
+  <!-- CHAPTER 01 — THE IDENTITY -->
   <section class="hero" id="home" aria-label="Introduction">
     <p class="chapter-label">Chapter 01 — The Identity</p>
     <div class="mascot-wrap">
@@ -454,16 +268,14 @@
     <p class="hero-philosophy">LEARN. EXPLORE. BUILD. SECURE. INNOVATE.</p>
   </section>
 
-  <!-- CHAPTER DIVIDER -->
   <div class="chapter-divider" aria-hidden="true"><span></span></div>
   <p class="transition-text">Every professional journey begins with understanding where you've been. Here's the ground I built from.</p>
 
-  <!-- ===== CHAPTER 02 — THE EXPERIENCE ===== -->
-  <div class="main">
+  <main class="main">
 
+    <!-- CHAPTER 02 — THE EXPERIENCE -->
     <p class="chapter-label" style="text-align:center;">Chapter 02 — The Experience</p>
 
-    <!-- PROFILE -->
     <div class="profile-header fade-section" id="about">
       <img src="profile.jpg.png" alt="Eze Solomon Ugochukwu">
       <div class="profile-info">
@@ -481,7 +293,6 @@
       </div>
     </div>
 
-    <!-- 1. CAREER SUMMARY -->
     <section class="fade-section" id="career-summary">
       <h2>Career Summary</h2>
       <p style="color:var(--text-secondary);">I am an Operations and Technology Professional building a career in the fintech industry, with a particular interest in customer support, digital payments and transaction investigation.</p>
@@ -490,7 +301,6 @@
       <p style="color:var(--text-secondary);margin-top:12px;">I am seeking an opportunity to contribute to a fintech organisation where I can support customers, assist with payment-related issues and help improve service delivery through reliable communication and problem-solving.</p>
     </section>
 
-    <!-- PROFESSIONAL EXPERIENCE -->
     <section class="fade-section">
       <h2>Professional Experience</h2>
       <details>
@@ -530,14 +340,12 @@
       </details>
     </section>
 
-    <!-- CHAPTER DIVIDER -->
     <div class="chapter-divider" aria-hidden="true"><span></span></div>
     <p class="transition-text">Experience builds capability. Here's what I bring to the table.</p>
 
-    <!-- ===== CHAPTER 03 — THE CAPABILITIES ===== -->
+    <!-- CHAPTER 03 — THE CAPABILITIES -->
     <p class="chapter-label" style="text-align:center;">Chapter 03 — The Capabilities</p>
 
-    <!-- 2. WHAT I CAN DO -->
     <section class="fade-section" id="skills">
       <h2>What I Can Do</h2>
       <div class="card" id="fintech">
@@ -566,143 +374,15 @@
       </div>
     </section>
 
-    <!-- CHAPTER DIVIDER -->
     <div class="chapter-divider" aria-hidden="true"><span></span></div>
     <p class="transition-text">Capability without proof is just a claim. Here's what I've actually built.</p>
 
-    <!-- ===== CHAPTER 04 — THE BUILDER'S SPACE ===== -->
+    <!-- CHAPTER 04 — THE BUILDER'S SPACE -->
     <p class="chapter-label" style="text-align:center;">Chapter 04 — The Builder's Space</p>
 
-    <!-- 3. PROJECTS -->
     <section class="fade-section" id="portfolio">
       <h2>Projects I Have Worked On</h2>
       <div class="card">
         <h3>KING Support Assistant</h3>
         <p class="status-demo">✓ Demonstration project</p>
-        <p>A customer support application built with React and TypeScript. Provides searchable guidance for common customer questions involving accounts, passwords and payment-related issues.</p>
-        <p><strong>My work:</strong> Developing the application, organising support guidance and working on its searchable functionality.</p>
-        <p><strong>Technologies:</strong> <code>React</code> · <code>TypeScript</code></p>
-        <div class="project-links">
-          <a href="https://dking-hub.github.io/king-support-assistant/" target="_blank" rel="noopener">Live Demo ↗</a>
-          <a href="https://github.com/dking-hub/king-support-assistant" target="_blank" rel="noopener">View Source Code ↗</a>
-        </div>
-      </div>
-      <div class="card">
-        <h3>KING Financial Intelligence (KFI)</h3>
-        <p class="status-dev">⚙ In development</p>
-        <p>A fintech engineering project focused on transaction investigation, financial data validation and evidence-based findings.</p>
-        <p><strong>My work:</strong> Developing and reviewing transaction investigation logic, improving runtime input validation, testing application behaviour and documenting technical findings.</p>
-        <p class="milestone">✓ Dec 2026 checkpoint: 58 tests passed · TypeScript compilation verified</p>
-        <p><strong>Technologies:</strong> <code>TypeScript</code> · <code>Node.js</code> · <code>Git</code> · <code>GitHub</code></p>
-        <p style="font-size:0.85em;color:var(--text-secondary);margin-top:8px;">Repository link to be added when ready for public access.</p>
-      </div>
-    </section>
-
-    <!-- CHAPTER DIVIDER -->
-    <div class="chapter-divider" aria-hidden="true"><span></span></div>
-    <p class="transition-text">Building requires tools. Exploring requires curiosity. Here's the landscape I'm moving through.</p>
-
-    <!-- ===== CHAPTER 05 — THE TECHNOLOGY UNIVERSE ===== -->
-    <p class="chapter-label" style="text-align:center;">Chapter 05 — The Technology Universe</p>
-
-    <!-- KINGDOM BUBBLES -->
-    <p class="kingdom-title">THE KINGDOM — AN INTERACTIVE TECHNOLOGY UNIVERSE</p>
-    <nav class="kingdom" aria-label="Explore technology areas">
-      <a class="bubble" href="#fintech">Fintech<span class="bubble-desc">Digital payments &amp; transaction investigation</span></a>
-      <a class="bubble" href="#skills">Customer Support<span class="bubble-desc">Issue handling &amp; clear communication</span></a>
-      <a class="bubble" href="#cybersecurity">Cybersecurity<span class="bubble-desc">Network security &amp; defensive practices</span></a>
-      <a class="bubble" href="#ethical-hacking">Ethical Hacking<span class="bubble-desc">Vulnerability research &amp; responsible disclosure</span></a>
-      <a class="bubble" href="#software">Software Development<span class="bubble-desc">React · TypeScript · Node.js</span></a>
-      <a class="bubble" href="#web3">Web3 &amp; Blockchain<span class="bubble-desc">Decentralised systems &amp; smart contracts</span></a>
-      <a class="bubble" href="#defi">DeFi &amp; Digital Assets<span class="bubble-desc">Decentralised finance &amp; on-chain mechanics</span></a>
-      <a class="bubble" href="#cloud">Cloud &amp; DevOps<span class="bubble-desc">CI/CD · deployment · infrastructure</span></a>
-      <a class="bubble" href="#ai">Artificial Intelligence<span class="bubble-desc">AI-assisted workflows &amp; tooling</span></a>
-      <a class="bubble" href="#networking">Networking &amp; Systems<span class="bubble-desc">Network architecture &amp; system security</span></a>
-      <a class="bubble" href="#programming">Programming<span class="bubble-desc">JavaScript · TypeScript · Node.js</span></a>
-      <a class="bubble" href="#innovation">Technology &amp; Innovation<span class="bubble-desc">Emerging tools &amp; new approaches</span></a>
-    </nav>
-
-    <!-- 4. TOOLS -->
-    <section class="fade-section" id="programming">
-      <h2>Tools I Use</h2>
-      <div class="tools-section">
-        <p><strong>Development:</strong> <code>React</code> · <code>TypeScript</code> · <code>JavaScript</code> · <code>Node.js</code> · <code>Git</code> · <code>GitHub</code></p>
-        <p><strong>Environment:</strong> Windows 11 · Visual Studio Code</p>
-        <p><strong>Fintech Concepts:</strong> Digital payment systems · Transaction investigation · Payment issue analysis · Customer support workflows</p>
-        <p><strong>Security Concepts:</strong> Network security · API security · Input validation · Ethical hacking principles</p>
-      </div>
-    </section>
-
-    <!-- CHAPTER DIVIDER -->
-    <div class="chapter-divider" aria-hidden="true"><span></span></div>
-    <p class="transition-text">The journey doesn't stop. Here's where I am and where I'm heading.</p>
-
-    <!-- ===== CHAPTER 06 — THE NEXT CHAPTER ===== -->
-    <p class="chapter-label" style="text-align:center;">Chapter 06 — The Next Chapter</p>
-
-    <!-- 5. ACADEMIC BACKGROUND -->
-    <section class="fade-section">
-      <h2>Academic Background</h2>
-      <div class="card">
-        <h3>National Open University of Nigeria (NOUN)</h3>
-        <p>B.Sc. Computer Science</p>
-        <p>Studies commenced: August 2025 · Currently paused</p>
-        <p>Academic interests include computer science, software development and the technical foundations of financial technology.</p>
-      </div>
-    </section>
-
-    <!-- 6. WHAT I AM LEARNING -->
-    <section class="fade-section">
-      <h2>What I Am Learning</h2>
-      <div class="card">
-        <h3>Fintech and Digital Payments</h3>
-        <p>Developing a deeper understanding of digital payment systems, transaction processing, payment operations and financial technology challenges.</p>
-      </div>
-      <div class="card">
-        <h3>Customer Support and Technical Support</h3>
-        <p>Improving my ability to understand customer issues, investigate reported problems, communicate solutions and support effective escalation.</p>
-      </div>
-      <div class="card" id="software">
-        <h3>Software Development</h3>
-        <p>Continuing to develop my skills in JavaScript, TypeScript, React and Node.js through practical projects.</p>
-      </div>
-      <div class="card" id="cybersecurity">
-        <h3>Cybersecurity</h3>
-        <p>Developing knowledge of cybersecurity fundamentals, network security, API security concepts, vulnerability assessment and defensive practices.</p>
-      </div>
-      <div class="card" id="ethical-hacking">
-        <h3>Ethical Hacking</h3>
-        <p>Exploring security testing principles, penetration testing methodology, vulnerability identification and responsible disclosure practices.</p>
-      </div>
-      <div class="card" id="web3">
-        <h3>Web3 &amp; Blockchain</h3>
-        <p>Building awareness of decentralised systems, smart contract concepts, blockchain architecture and on-chain security.</p>
-      </div>
-      <div class="card" id="defi">
-        <h3>DeFi &amp; Digital Assets</h3>
-        <p>Exploring decentralised finance concepts, digital asset management, on-chain transaction mechanics and smart contract risks.</p>
-      </div>
-      <div class="card" id="cloud">
-        <h3>Cloud &amp; DevOps</h3>
-        <p>Building awareness of deployment pipelines, CI/CD workflows, infrastructure as code and the principles behind reliable software delivery.</p>
-      </div>
-      <div class="card" id="ai">
-        <h3>Artificial Intelligence</h3>
-        <p>Exploring how AI-assisted tools can support research, documentation and development workflows while maintaining critical review of outputs.</p>
-      </div>
-      <div class="card" id="networking">
-        <h3>Networking &amp; Systems</h3>
-        <p>Developing understanding of network fundamentals, system architecture, protocol security and infrastructure-level defence.</p>
-      </div>
-      <div class="card" id="innovation">
-        <h3>Technology &amp; Innovation</h3>
-        <p>Staying current with emerging tools, frameworks and approaches that can improve financial services, security postures and developer workflows.</p>
-      </div>
-    </section>
-
-    <!-- CONNECT -->
-    <section class="fade-section" id="contact">
-      <h2>Connect</h2>
-      <div class="socials">
-        <a href="https://github.com/dking-hub" target="_blank" rel="noopener" aria-label="GitHub">
-          <svg viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0   
+        <p>A customer support application built with React and TypeScript. Provides   
