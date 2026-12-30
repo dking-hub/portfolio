@@ -14,7 +14,7 @@ My primary professional direction is **Fintech Customer Support, Payment Operati
 
 ## About This Portfolio
 
-This website serves as my central professional portfolio. It brings together my background, capabilities, projects, tools, academic experience and ongoing learning journey.
+This website serves as my central professional portfolio. It brings together my background, capabilities, projects, tools, academic experience and ongoing learning journey through an interactive, chapter-based experience.
 
 It is designed to help recruiters, employers, collaborators and technology enthusiasts understand:
 
@@ -26,6 +26,36 @@ It is designed to help recruiters, employers, collaborators and technology enthu
 - How to connect with me.
 
 The portfolio continues to evolve as I gain experience, develop new skills and build more projects.
+
+---
+
+## The Experience
+
+The portfolio is structured as a six-chapter journey:
+
+| Chapter | Title | Content |
+|---|---|---|
+| 01 | The Identity | Brand introduction, professional direction, philosophy |
+| 02 | The Experience | Career summary, professional experience (expandable) |
+| 03 | The Capabilities | Six core capability areas |
+| 04 | The Builder's Space | Projects: KING Support Assistant + KFI |
+| 05 | The Technology Universe | 12 interactive floating bubbles, tools |
+| 06 | The Next Chapter | Academic background, learning areas, contact |
+
+Each chapter connects to the next with narrative transitions, creating a continuous journey rather than disconnected sections.
+
+---
+
+## Features
+
+- **Dark / Light / System theme** — switchable from the navbar, remembered between visits
+- **12 interactive kingdom bubbles** — floating, animated, each linking to a relevant section
+- **Expandable professional experience** — click to reveal full role details
+- **Floating avatar** — stays visible while scrolling (bottom-right)
+- **Chapter-based navigation** — smooth scroll with sticky navbar
+- **Fully responsive** — desktop, tablet and mobile
+- **Accessible** — keyboard navigation, ARIA labels, reduced-motion support
+- **Google Search Console verified** — indexed and discoverable
 
 ---
 
@@ -80,19 +110,6 @@ An ongoing project focused on financial intelligence, fintech problem investigat
 
 ---
 
-## Portfolio Structure
-
-| # | Section | Description |
-|---|---|---|
-| 1 | **Career Summary** | Professional background and career direction |
-| 2 | **What I Can Do** | Six core capability areas |
-| 3 | **Projects I Have Worked On** | Practical projects and development work |
-| 4 | **Tools I Use** | Development stack, environment and fintech concepts |
-| 5 | **Academic Background** | B.Sc. Computer Science — NOUN |
-| 6 | **What I Am Learning** | 10 active learning areas |
-
----
-
 ## Tech Stack
 
 `HTML5` · `CSS3` · `JavaScript` · `React` · `TypeScript` · `Node.js` · `Git` · `GitHub Pages`
@@ -105,11 +122,11 @@ The portfolio uses a dark, modern technology-inspired visual identity.
 
 | Colour | Hex Code | Purpose |
 |---|---|---|
-| Midnight Black | `#050914` | Main background |
+| Midnight Black | `#050914` | Main background (dark mode) |
 | Deep Navy Blue | `#0B1630` | Content panels and navigation |
 | Electric Blue | `#087BFF` | Links, buttons and highlights |
 | Royal Gold | `#D9A52E` | Brand and crown accents |
-| Soft White | `#F4F7FC` | Primary text |
+| Soft White | `#F4F7FC` | Primary text (dark mode) |
 | Muted Silver | `#AAB6CA` | Secondary text |
 | Border Blue-Grey | `#243550` | Card borders and dividers |
 | Success Green | `#22C55E` | Verified milestones |
@@ -117,7 +134,7 @@ The portfolio uses a dark, modern technology-inspired visual identity.
 
 **Fonts:** Poppins (headings) · Inter (body) · JetBrains Mono (code)
 
-**Features:** Interactive floating bubbles · Expandable experience sections · Full mobile responsiveness · Keyboard accessibility · Reduced-motion support · ARIA labels
+**Light mode** adapts the same palette to a clean, professional light background with adjusted contrast.
 
 ---
 
@@ -135,6 +152,18 @@ TheKingGuyHacks represents curiosity, continuous learning, practical development
 
 ---
 
+## SEO and Discoverability
+
+- Google Search Console verified
+- Sitemap submitted (`sitemap.xml`)
+- `robots.txt` configured
+- Open Graph metadata for social sharing
+- Descriptive page title and meta description
+- Semantic HTML with proper heading hierarchy
+- Favicon set
+
+---
+
 ## Connect With Me
 
 I welcome professional opportunities, collaboration, meaningful conversations and opportunities to learn from others.
@@ -149,6 +178,19 @@ I welcome professional opportunities, collaboration, meaningful conversations an
 | Instagram | https://www.instagram.com/thekingguyhacks |
 | Telegram | https://t.me/TheKingGuyHacks |
 | Discord | https://discord.com/users/1241855608018309121 |
+
+---
+
+## Repository Structure
+
+| File | Purpose |
+|---|---|
+| `index.html` | Main portfolio page (all-in-one) |
+| `profile.jpg.png` | Profile photo (hero + floating avatar + favicon) |
+| `background.jpg.png` | Subtle background image |
+| `sitemap.xml` | Google sitemap |
+| `robots.txt` | Search engine directives |
+| `README.md` | This file |
 
 ---
 
