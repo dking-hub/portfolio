@@ -8,13 +8,13 @@
 
 <title>Eze Solomon Ugochukwu | TheKingGuyHacks – Fintech, Cybersecurity & Technology</title>
 
-<meta name="description" content="Eze Solomon Ugochukwu, known as TheKingGuyHacks. Fintech customer support, payment operations, transaction investigation, cybersecurity, ethical hacking and software development portfolio.">
+<meta name="description" content="Eze Solomon Ugochukwu, known as TheKingGuyHacks. Fintech operations, payment investigation, double-entry accounting, financial technology, cybersecurity, ethical hacking and software development portfolio.">
 
 <meta name="author" content="Eze Solomon Ugochukwu">
 <meta name="theme-color" content="#050914">
 
 <meta property="og:title" content="Eze Solomon Ugochukwu | TheKingGuyHacks">
-<meta property="og:description" content="Fintech · Cybersecurity · Ethical Hacking · Software Development · Payment Operations">
+<meta property="og:description" content="Fintech · Financial Systems · Cybersecurity · Ethical Hacking · Software Development · Payment Operations">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dking-hub.github.io/portfolio/">
 
@@ -26,7 +26,6 @@
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
 
-<!-- Apply the saved theme before the page renders to reduce theme flashing. -->
 <script>
 (function () {
     try {
@@ -686,6 +685,142 @@ details[open] summary {
 }
 
 /* =========================================
+   8A. NEW KING FINTECH PROJECT STYLES
+========================================= */
+
+.project-card {
+    position: relative;
+    border-left: 3px solid var(--ab);
+}
+
+.project-card.cash-desk {
+    border-left-color: var(--ag);
+}
+
+.project-category {
+    color: var(--ag);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.72em;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-bottom: 8px;
+}
+
+.project-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 0.72em;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+    border: 1px solid var(--bc);
+}
+
+.project-status.active {
+    color: var(--ok);
+    background: rgba(34, 197, 94, 0.08);
+    border-color: rgba(34, 197, 94, 0.25);
+}
+
+.project-status.planned {
+    color: var(--warn);
+    background: rgba(245, 158, 11, 0.08);
+    border-color: rgba(245, 158, 11, 0.25);
+}
+
+.project-lead {
+    color: var(--tp) !important;
+    font-weight: 500;
+    font-size: 1em !important;
+    margin-bottom: 12px !important;
+}
+
+.project-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 12px 0;
+}
+
+.project-tags span {
+    background: var(--bbg);
+    color: var(--ts);
+    border: 1px solid var(--bc);
+    border-radius: 4px;
+    padding: 4px 9px;
+    font-size: 0.78em;
+}
+
+.project-section-title {
+    color: var(--ag);
+    font-family: "Poppins", sans-serif;
+    font-size: 0.96em;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+
+.project-note {
+    border: 1px solid var(--bc);
+    background: var(--bbg);
+    border-radius: 6px;
+    padding: 12px 14px;
+    margin-top: 16px;
+    color: var(--ts);
+    font-size: 0.85em;
+}
+
+.project-note strong {
+    color: var(--tp);
+}
+
+.project-roadmap {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.86em;
+}
+
+.project-roadmap th,
+.project-roadmap td {
+    text-align: left;
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--bc);
+    color: var(--ts);
+}
+
+.project-roadmap th {
+    color: var(--tp);
+    font-weight: 600;
+}
+
+.project-roadmap tr:last-child td {
+    font-weight: 700;
+    color: var(--ag);
+}
+
+.project-roadmap td:last-child,
+.project-roadmap th:last-child {
+    text-align: right;
+    white-space: nowrap;
+}
+
+.project-card details {
+    margin-top: 16px;
+}
+
+.project-card .dc ul {
+    margin-bottom: 12px;
+}
+
+.project-card .dc a {
+    font-weight: 600;
+}
+
+/* =========================================
    9. TECHNOLOGY UNIVERSE
 ========================================= */
 
@@ -1025,6 +1160,15 @@ details[open] summary {
     .tt {
         font-size: 0.82em;
     }
+
+    .project-roadmap {
+        font-size: 0.76em;
+    }
+
+    .project-roadmap th,
+    .project-roadmap td {
+        padding: 8px 5px;
+    }
 }
 
 @media (max-width: 420px) {
@@ -1103,17 +1247,9 @@ details[open] summary {
 
     <div class="ts" role="group" aria-label="Theme selection">
 
-        <button class="tb" type="button" data-t="dark" aria-label="Dark theme" aria-pressed="false">
-            🌙
-        </button>
-
-        <button class="tb" type="button" data-t="light" aria-label="Light theme" aria-pressed="false">
-            ☀️
-        </button>
-
-        <button class="tb" type="button" data-t="system" aria-label="System theme" aria-pressed="false">
-            ⚙️
-        </button>
+        <button class="tb" type="button" data-t="dark" aria-label="Dark theme" aria-pressed="false">🌙</button>
+        <button class="tb" type="button" data-t="light" aria-label="Light theme" aria-pressed="false">☀️</button>
+        <button class="tb" type="button" data-t="system" aria-label="System theme" aria-pressed="false">⚙️</button>
 
     </div>
 
@@ -1128,11 +1264,7 @@ details[open] summary {
     <p class="cl">Chapter 01 — The Identity</p>
 
     <div class="mw">
-        <img
-            src="profile.jpg.png"
-            alt="TheKingGuyHacks profile image"
-            class="msc"
-        >
+        <img src="profile.jpg.png" alt="TheKingGuyHacks profile image" class="msc">
     </div>
 
     <p class="hb">THEKINGGUYHACKS</p>
@@ -1177,10 +1309,7 @@ details[open] summary {
 
     <div class="ph" id="about">
 
-        <img
-            src="profile.jpg.png"
-            alt="Eze Solomon Ugochukwu"
-        >
+        <img src="profile.jpg.png" alt="Eze Solomon Ugochukwu">
 
         <div class="pi">
 
@@ -1231,11 +1360,10 @@ details[open] summary {
 
         <p style="color:var(--ts);margin-top:12px">
             I am also developing my technical capabilities through practical
-            software projects using React, TypeScript and Node.js. My projects
-            include KING Support Assistant, a customer support demonstration
-            application, and KING Financial Intelligence (KFI), a fintech
-            project focused on transaction investigation and evidence-based
-            findings.
+            software projects using React, TypeScript, Node.js and PostgreSQL.
+            My projects include KING Support Assistant, KING Financial
+            Intelligence (KFI), KING — Double-Entry Ledger &amp; Transfer Engine
+            and KING — Fintech Cash Desk.
         </p>
 
         <p style="color:var(--ts);margin-top:12px">
@@ -1245,71 +1373,73 @@ details[open] summary {
             and problem-solving.
         </p>
 
-        <h2>Professional Experience</h2>
-
-        <details>
-            <summary>
-                Linkway Electronics (MeWe NG) — Operations, Administration,
-                HR &amp; IT Support
-            </summary>
-
-            <div class="dc">
-
-                <p class="dt">June 2026 – November 2026</p>
-
-                <p>
-                    My responsibilities developed across office administration,
-                    recruitment support, management assistance, IT support
-                    and logistics.
-                </p>
-
-                <h3>Office Administration</h3>
-
-                <ul>
-                    <li>Supported day-to-day office administration and operational activities.</li>
-                    <li>Assisted with documentation, coordination and internal communication.</li>
-                    <li>Helped ensure that assigned administrative tasks were completed.</li>
-                </ul>
-
-                <h3>HR Recruitment and Administration</h3>
-
-                <ul>
-                    <li>Supported recruitment and staff administration activities.</li>
-                    <li>Assisted with recruitment coordination and communication.</li>
-                    <li>Helped manage employee-related administrative information.</li>
-                </ul>
-
-                <h3>Personal Assistant to Management</h3>
-
-                <ul>
-                    <li>Supported management schedules and appointments.</li>
-                    <li>Coordinated travel and accommodation arrangements.</li>
-                    <li>Assisted with correspondence and communication between management and Nigerian staff.</li>
-                    <li>Prepared operational reports and supported administrative follow-ups.</li>
-                    <li>Handled confidential business information and documentation.</li>
-                </ul>
-
-                <h3>IT and Logistics Support</h3>
-
-                <ul>
-                    <li>Assisted with troubleshooting staff technology and workplace system issues.</li>
-                    <li>Coordinated procurement and logistics requests.</li>
-                    <li>Supported operational problem-solving across different departments.</li>
-                    <li>Assisted with communication and coordination between management, staff and service providers.</li>
-                </ul>
-
-                <p>
-                    <strong>Transferable value to fintech:</strong>
-                    This experience strengthened my ability to coordinate
-                    operational processes, investigate reported problems,
-                    communicate with different stakeholders, manage
-                    documentation and support technology-related issues.
-                </p>
-
-            </div>
-        </details>
-
     </section>
+
+    <!-- PROFESSIONAL EXPERIENCE -->
+
+    <h2>Professional Experience</h2>
+
+    <details>
+        <summary>
+            Linkway Electronics (MeWe NG) — Operations, Administration,
+            HR &amp; IT Support
+        </summary>
+
+        <div class="dc">
+
+            <p class="dt">June 2026 – November 2026</p>
+
+            <p>
+                My responsibilities developed across office administration,
+                recruitment support, management assistance, IT support
+                and logistics.
+            </p>
+
+            <h3>Office Administration</h3>
+
+            <ul>
+                <li>Supported day-to-day office administration and operational activities.</li>
+                <li>Assisted with documentation, coordination and internal communication.</li>
+                <li>Helped ensure that assigned administrative tasks were completed.</li>
+            </ul>
+
+            <h3>HR Recruitment and Administration</h3>
+
+            <ul>
+                <li>Supported recruitment and staff administration activities.</li>
+                <li>Assisted with recruitment coordination and communication.</li>
+                <li>Helped manage employee-related administrative information.</li>
+            </ul>
+
+            <h3>Personal Assistant to Management</h3>
+
+            <ul>
+                <li>Supported management schedules and appointments.</li>
+                <li>Coordinated travel and accommodation arrangements.</li>
+                <li>Assisted with correspondence and communication between management and Nigerian staff.</li>
+                <li>Prepared operational reports and supported administrative follow-ups.</li>
+                <li>Handled confidential business information and documentation.</li>
+            </ul>
+
+            <h3>IT and Logistics Support</h3>
+
+            <ul>
+                <li>Assisted with troubleshooting staff technology and workplace system issues.</li>
+                <li>Coordinated procurement and logistics requests.</li>
+                <li>Supported operational problem-solving across different departments.</li>
+                <li>Assisted with communication and coordination between management, staff and service providers.</li>
+            </ul>
+
+            <p>
+                <strong>Transferable value to fintech:</strong>
+                This experience strengthened my ability to coordinate
+                operational processes, investigate reported problems,
+                communicate with different stakeholders, manage
+                documentation and support technology-related issues.
+            </p>
+
+        </div>
+    </details>
 
     <div class="cd" aria-hidden="true"><span></span></div>
 
@@ -1404,7 +1534,8 @@ details[open] summary {
     <div class="cd" aria-hidden="true"><span></span></div>
 
     <p class="tt">
-        Capability without proof is just a claim. Here's what I've actually built.
+        Capability without proof is just a claim. Here's what I've actually built
+        and what I'm developing next.
     </p>
 
     <!-- =========================================
@@ -1418,6 +1549,8 @@ details[open] summary {
     <section id="portfolio">
 
         <h2>PROJECTS I HAVE WORKED ON</h2>
+
+        <!-- PROJECT 1: KING SUPPORT ASSISTANT -->
 
         <div class="cd2">
 
@@ -1444,25 +1577,21 @@ details[open] summary {
 
             <div class="pl">
 
-                <a
-                    href="https://dking-hub.github.io/king-support-assistant/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
+                <a href="https://dking-hub.github.io/king-support-assistant/"
+                   target="_blank" rel="noopener noreferrer">
                     Live Demo ↗
                 </a>
 
-                <a
-                    href="https://github.com/dking-hub/king-support-assistant"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
+                <a href="https://github.com/dking-hub/king-support-assistant"
+                   target="_blank" rel="noopener noreferrer">
                     View Source Code ↗
                 </a>
 
             </div>
 
         </div>
+
+        <!-- PROJECT 2: KING FINANCIAL INTELLIGENCE -->
 
         <div class="cd2">
 
@@ -1502,6 +1631,327 @@ details[open] summary {
 
         </div>
 
+        <!-- =========================================
+             PROJECT 3: DOUBLE-ENTRY LEDGER
+        ========================================== -->
+
+        <article class="cd2 project-card" id="king-ledger">
+
+            <p class="project-category">
+                KING FINTECH PROJECT 01 · FINANCIAL INFRASTRUCTURE
+            </p>
+
+            <p class="project-status active">
+                ● IN PROGRESS
+            </p>
+
+            <h3>KING — Double-Entry Ledger &amp; Transfer Engine</h3>
+
+            <p class="project-lead">
+                Building the financial foundation behind reliable,
+                multi-currency transaction processing.
+            </p>
+
+            <p>
+                An independently developed fintech infrastructure project
+                focused on building a robust double-entry ledger and transfer
+                engine with internationally oriented architecture.
+            </p>
+
+            <p>
+                The project explores how financial systems maintain accurate
+                account balances, record transactions, enforce accounting
+                principles and process transfers reliably across multiple
+                currencies.
+            </p>
+
+            <div class="project-tags">
+                <span>PostgreSQL</span>
+                <span>Node.js</span>
+                <span>JavaScript</span>
+                <span>SQL</span>
+                <span>Git</span>
+                <span>GitHub</span>
+            </div>
+
+            <details>
+
+                <summary>Explore project details, architecture and roadmap</summary>
+
+                <div class="dc">
+
+                    <h3>Problem Being Addressed</h3>
+
+                    <p>
+                        Financial applications need accurate transaction
+                        records, consistent account balances and safeguards
+                        against invalid or incomplete financial operations.
+                        This project explores the database and backend
+                        engineering principles required to support those
+                        responsibilities.
+                    </p>
+
+                    <h3 class="project-section-title">Project Objectives</h3>
+
+                    <ul>
+                        <li>Build a structured financial database.</li>
+                        <li>Implement multi-currency account architecture.</li>
+                        <li>Enforce double-entry accounting principles.</li>
+                        <li>Maintain reliable and auditable financial records.</li>
+                        <li>Develop atomic and idempotent transfer processing.</li>
+                        <li>Introduce currency-specific minor units.</li>
+                        <li>Develop foreign exchange architecture.</li>
+                        <li>Implement security and authorization.</li>
+                        <li>Support reconciliation and transaction integrity.</li>
+                    </ul>
+
+                    <h3 class="project-section-title">Verified Work Completed</h3>
+
+                    <ul>
+                        <li>Relational database architecture and schema development.</li>
+                        <li>Multi-currency registry covering NGN, USD, GBP, JPY and KWD.</li>
+                        <li>Currency consistency enforcement across accounts and transfers.</li>
+                        <li>Ledger currency integrity constraints.</li>
+                        <li>Transfer participant management.</li>
+                        <li>Sender and receiver identity validation.</li>
+                        <li>Protection against transfer updates that invalidate registered participants.</li>
+                        <li>Database backup and restoration verification.</li>
+                        <li>Database integrity and debit-credit reconciliation checks.</li>
+                    </ul>
+
+                    <div class="project-note">
+                        <strong>Development checkpoint:</strong>
+                        Six database migrations have been successfully applied
+                        and tested in the restored test database. The original
+                        database remains untouched by this migration work.
+                    </div>
+
+                    <h3 class="project-section-title">Current Development Stage</h3>
+
+                    <p>
+                        Migration 007 — Transfer Participant Completeness
+                        is currently at the design and review stage. Its
+                        objective is to ensure every committed transfer
+                        has exactly one valid sender and receiver participant.
+                    </p>
+
+                    <p>
+                        This stage also involves reviewing database
+                        constraints, transaction behaviour and participant
+                        lifecycle rules before implementation.
+                    </p>
+
+                    <h3 class="project-section-title">Development Roadmap</h3>
+
+                    <ul>
+                        <li><strong>Phase 1 — International database architecture:</strong> Multi-currency records, integrity constraints and reconciliation.</li>
+                        <li><strong>Phase 2 — Advanced double-entry accounting:</strong> Balanced journal entries, general ledger, trial balance and financial statements.</li>
+                        <li><strong>Phase 3 — International transfer engine:</strong> Atomic transfers, idempotency, concurrency controls, reversals and failure recovery.</li>
+                        <li><strong>Phase 4 — Foreign exchange engine:</strong> Currency conversion, rates, quotes, fees and FX accounting.</li>
+                        <li><strong>Phase 5 — Security:</strong> Authentication, authorization, access control, audit logs and API protection.</li>
+                        <li><strong>Phase 6 — Backend API:</strong> Documented REST endpoints and structured error handling.</li>
+                        <li><strong>Phase 7 — Frontend dashboard:</strong> Accounts, balances, transfers, history and reporting.</li>
+                        <li><strong>Phase 8 — Testing and reliability:</strong> Integration, concurrency, security, reconciliation and end-to-end tests.</li>
+                        <li><strong>Phase 9 — Deployment and documentation:</strong> Docker, CI/CD, deployment, architecture documentation and project delivery.</li>
+                    </ul>
+
+                    <h3 class="project-section-title">Engineering Focus</h3>
+
+                    <p>
+                        This project is helping me develop practical knowledge
+                        of relational database design, financial accounting
+                        principles, transaction integrity, backend engineering
+                        and the importance of reliable financial records.
+                    </p>
+
+                    <div class="project-note">
+                        <strong>Project scope:</strong>
+                        This is an educational and portfolio engineering
+                        project. International architecture is a development
+                        objective, not a claim of commercial deployment,
+                        licensing or production readiness.
+                    </div>
+
+                </div>
+
+            </details>
+
+        </article>
+
+        <!-- =========================================
+             PROJECT 4: FINTECH CASH DESK
+        ========================================== -->
+
+        <article class="cd2 project-card cash-desk" id="king-cash-desk">
+
+            <p class="project-category">
+                KING FINTECH PROJECT 02 · FINTECH PRODUCT DEVELOPMENT
+            </p>
+
+            <p class="project-status planned">
+                ◷ PLANNED · DEVELOPMENT PENDING
+            </p>
+
+            <h3>KING — Fintech Cash Desk</h3>
+
+            <p class="project-lead">
+                Your intelligent digital financial assistant and customer
+                experience assistant.
+            </p>
+
+            <p>
+                A hybrid fintech product concept designed to combine
+                digital financial services, intelligent customer assistance
+                and financial operations within one unified experience.
+            </p>
+
+            <p>
+                The goal is to create a platform where customers can interact
+                with financial services, receive assistance, track transactions
+                and resolve payment-related issues while operations teams
+                manage customer requests and financial activities.
+            </p>
+
+            <div class="project-tags">
+                <span>Fintech Product</span>
+                <span>Customer Experience</span>
+                <span>Financial Operations</span>
+                <span>Digital Payments</span>
+                <span>Product Development</span>
+            </div>
+
+            <details>
+
+                <summary>Explore product vision, capabilities and MVP roadmap</summary>
+
+                <div class="dc">
+
+                    <h3>Problem Being Addressed</h3>
+
+                    <p>
+                        Financial service users often need to move between
+                        different channels to access services, understand
+                        transaction activity and get help resolving payment
+                        problems.
+                    </p>
+
+                    <p>
+                        KING — Fintech Cash Desk is a product concept
+                        exploring how financial services and customer
+                        support workflows can be brought together into
+                        a more unified experience.
+                    </p>
+
+                    <h3 class="project-section-title">Product Hierarchy</h3>
+
+                    <ul>
+                        <li><strong>Customer experience:</strong> Intelligent customer assistant and service guidance.</li>
+                        <li><strong>Digital financial services:</strong> Demonstration financial services and simulated transactions.</li>
+                        <li><strong>Customer support:</strong> Complaint handling and customer assistance.</li>
+                        <li><strong>Payment investigations:</strong> Transaction tracking and case management.</li>
+                        <li><strong>Customer profiles:</strong> Account enquiries and customer information.</li>
+                        <li><strong>Financial operations:</strong> Operational monitoring and support workflows.</li>
+                    </ul>
+
+                    <h3 class="project-section-title">Planned Capabilities</h3>
+
+                    <ul>
+                        <li>Account enquiries.</li>
+                        <li>Simulated transfers.</li>
+                        <li>Bill payment demonstrations.</li>
+                        <li>Transaction tracking.</li>
+                        <li>Customer support assistance.</li>
+                        <li>Complaint management.</li>
+                        <li>Payment investigations.</li>
+                        <li>Customer profiles.</li>
+                        <li>Financial operations monitoring.</li>
+                    </ul>
+
+                    <h3 class="project-section-title">Original MVP Roadmap</h3>
+
+                    <p>
+                        The initial MVP has an approved planning estimate
+                        of 249 minutes.
+                    </p>
+
+                    <table class="project-roadmap">
+                        <thead>
+                            <tr>
+                                <th>Development Area</th>
+                                <th>Duration</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Foundation</td>
+                                <td>20 min</td>
+                            </tr>
+                            <tr>
+                                <td>Interface</td>
+                                <td>40 min</td>
+                            </tr>
+                            <tr>
+                                <td>Assistant</td>
+                                <td>45 min</td>
+                            </tr>
+                            <tr>
+                                <td>Financial services</td>
+                                <td>40 min</td>
+                            </tr>
+                            <tr>
+                                <td>Customer support</td>
+                                <td>55 min</td>
+                            </tr>
+                            <tr>
+                                <td>Integration</td>
+                                <td>25 min</td>
+                            </tr>
+                            <tr>
+                                <td>Testing and documentation</td>
+                                <td>24 min</td>
+                            </tr>
+                            <tr>
+                                <td>TOTAL</td>
+                                <td>249 min</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <h3 class="project-section-title">Development Approach</h3>
+
+                    <p>
+                        The project will begin with a focused MVP and can
+                        expand as the product architecture and requirements
+                        develop.
+                    </p>
+
+                    <p>
+                        Technology choices and implementation details
+                        will be documented as they are confirmed during
+                        actual development.
+                    </p>
+
+                    <div class="project-note">
+                        <strong>Project status:</strong>
+                        This is currently a planned project. Its features
+                        and roadmap describe intended development, not
+                        completed functionality.
+                    </div>
+
+                    <div class="project-note">
+                        <strong>Demonstration safety:</strong>
+                        Initial financial activities will use fictional
+                        accounts and simulated funds. This project is not
+                        presented as a licensed financial service.
+                    </div>
+
+                </div>
+
+            </details>
+
+        </article>
+
     </section>
 
     <div class="cd" aria-hidden="true"><span></span></div>
@@ -1532,9 +1982,9 @@ details[open] summary {
                 <span class="bd">Digital payments &amp; transaction investigation</span>
             </a>
 
-            <a class="bb" href="#skills">
-                Customer Support
-                <span class="bd">Issue handling &amp; clear communication</span>
+            <a class="bb" href="#king-ledger">
+                Financial Systems
+                <span class="bd">Double-entry accounting &amp; transfer integrity</span>
             </a>
 
             <a class="bb" href="#cybersecurity">
@@ -1612,6 +2062,12 @@ details[open] summary {
             </p>
 
             <p>
+                <strong>Database Engineering:</strong>
+                <code>PostgreSQL</code> ·
+                <code>SQL</code>
+            </p>
+
+            <p>
                 <strong>Environment:</strong>
                 Windows 11 · Visual Studio Code
             </p>
@@ -1619,7 +2075,8 @@ details[open] summary {
             <p>
                 <strong>Fintech Concepts:</strong>
                 Digital payment systems · Transaction investigation ·
-                Payment issue analysis · Customer support workflows
+                Payment issue analysis · Customer support workflows ·
+                Double-entry accounting · Multi-currency architecture
             </p>
 
             <p>
@@ -1646,9 +2103,7 @@ details[open] summary {
         Chapter 06 — The Next Chapter
     </p>
 
-    <!-- =========================================
-         ACADEMIC BACKGROUND
-    ========================================== -->
+    <!-- ACADEMIC BACKGROUND -->
 
     <section id="academic-background">
 
@@ -1672,9 +2127,7 @@ details[open] summary {
 
     </section>
 
-    <!-- =========================================
-         WHAT I AM LEARNING
-    ========================================== -->
+    <!-- WHAT I AM LEARNING -->
 
     <section id="learning">
 
@@ -1688,6 +2141,19 @@ details[open] summary {
                 Developing a deeper understanding of digital payment systems,
                 transaction processing, payment operations and financial
                 technology challenges.
+            </p>
+
+        </div>
+
+        <div class="cd2">
+
+            <h3>Financial Systems and Database Engineering</h3>
+
+            <p>
+                Developing practical knowledge of PostgreSQL, relational
+                database design, double-entry accounting, transaction
+                integrity, multi-currency systems and financial reconciliation
+                through the KING — Double-Entry Ledger &amp; Transfer Engine.
             </p>
 
         </div>
@@ -1799,6 +2265,18 @@ details[open] summary {
 
         </div>
 
+        <div class="cd2" id="programming">
+
+            <h3>Programming</h3>
+
+            <p>
+                Continuing to build programming knowledge through
+                practical software development, database work and
+                backend engineering exercises.
+            </p>
+
+        </div>
+
         <div class="cd2" id="innovation">
 
             <h3>Technology &amp; Innovation</h3>
@@ -1828,79 +2306,52 @@ details[open] summary {
 
         <div class="so">
 
-            <a
-                href="mailto:solomonugochukwueze@gmail.com"
-                aria-label="Email"
-            >
+            <a href="mailto:solomonugochukwueze@gmail.com" aria-label="Email">
                 Email
             </a>
 
-            <a
-                href="https://github.com/dking-hub"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-            >
+            <a href="https://github.com/dking-hub"
+               target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
-                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 0.405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
                 </svg>
                 GitHub
             </a>
 
-            <a
-                href="https://www.linkedin.com/in/solomon-ugochukwu-eze"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-            >
+            <a href="https://www.linkedin.com/in/solomon-ugochukwu-eze"
+               target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                 </svg>
                 LinkedIn
             </a>
 
-            <a
-                href="https://x.com/thekingguyhacks"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="X"
-            >
+            <a href="https://x.com/thekingguyhacks"
+               target="_blank" rel="noopener noreferrer" aria-label="X">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
                 </svg>
                 X
             </a>
 
-            <a
-                href="https://www.instagram.com/thekingguyhacks"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Instagram"
-            >
+            <a href="https://www.instagram.com/thekingguyhacks"
+               target="_blank" rel="noopener noreferrer" aria-label="Instagram">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
                 </svg>
                 Instagram
             </a>
 
-            <a
-                href="https://t.me/TheKingGuyHacks"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Telegram"
-            >
+            <a href="https://t.me/TheKingGuyHacks"
+               target="_blank" rel="noopener noreferrer" aria-label="Telegram">
                 <svg viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M11.944 0A12 12 0 000 12a12 12 0 0012 12 12 12 0 0012-12A12 12 0 0012 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 01.171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.647-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/>
                 </svg>
                 Telegram
             </a>
 
-            <a
-                href="https://discord.com/users/1241855608018309121"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="Discord"
-            >
+            <a href="https://discord.com/users/1241855608018309121"
+               target="_blank" rel="noopener noreferrer" aria-label="Discord">
                 Discord
             </a>
 
@@ -1932,11 +2383,7 @@ details[open] summary {
 <!-- Floating profile image -->
 
 <a href="#home" aria-label="Back to top">
-    <img
-        src="profile.jpg.png"
-        alt=""
-        class="fa"
-    >
+    <img src="profile.jpg.png" alt="" class="fa">
 </a>
 
 <!-- =========================================
@@ -1953,13 +2400,6 @@ details[open] summary {
     const systemPreference = window.matchMedia(
         "(prefers-color-scheme: light)"
     );
-
-    /*
-     * Available modes:
-     * dark   = Always use dark theme.
-     * light  = Always use light theme.
-     * system = Follow the visitor's device preference.
-     */
 
     function getSavedTheme() {
         try {
@@ -2002,7 +2442,7 @@ details[open] summary {
         try {
             localStorage.setItem("theme", mode);
         } catch (error) {
-            // The theme still works for the current page if storage is unavailable.
+            // Theme remains functional for the current page.
         }
     }
 
@@ -2019,11 +2459,6 @@ details[open] summary {
         });
     });
 
-    /*
-     * When System mode is selected, changes to the operating
-     * system's appearance preference are reflected immediately.
-     */
-
     function handleSystemThemeChange() {
         if (selectedTheme === "system") {
             applyTheme("system");
@@ -2036,15 +2471,7 @@ details[open] summary {
         systemPreference.addListener(handleSystemThemeChange);
     }
 
-    /*
-     * Apply the saved visitor preference.
-     */
-
     applyTheme(selectedTheme);
-
-    /*
-     * Automatically update the copyright year.
-     */
 
     const yearElement = document.getElementById("currentYear");
 
