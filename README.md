@@ -16,9 +16,9 @@ I approach technology with a global mindset. My ambition is not to build product
 
 **My principle is simple: Build with the world in mind.**
 
-🌐 **Live Portfolio:** [https://dking-hub.github.io/portfolio/](https://dking-hub.github.io/portfolio/)
+🌐 **Live Portfolio:** [https://thekingguyhacks.github.io/portfolio/](https://thekingguyhacks.github.io/portfolio/)
 
-💻 **GitHub:** [https://github.com/dking-hub](https://github.com/dking-hub)
+💻 **GitHub:** [https://github.com/thekingguyhacks](https://github.com/thekingguyhacks)
 
 ---
 
@@ -225,8 +225,8 @@ This was my demonstration project. Building it gave me practical experience taki
 
 `React` · `TypeScript`
 
-- [Live Demo](https://dking-hub.github.io/king-support-assistant/)
-- [Source Code](https://github.com/dking-hub/king-support-assistant)
+- [Live Demo](https://thekingguyhacks.github.io/king-support-assistant/)
+- [Source Code](https://github.com/thekingguyhacks/king-support-assistant)
 
 ---
 
@@ -765,7 +765,7 @@ The portfolio includes search and social-sharing considerations:
 
 **Canonical portfolio address:**
 
-[https://dking-hub.github.io/portfolio/](https://dking-hub.github.io/portfolio/)
+[https://thekingguyhacks.github.io/portfolio/](https://thekingguyhacks.github.io/portfolio/)
 
 ---
 
@@ -795,8 +795,8 @@ I am open to connecting with people and organisations across international marke
 | Platform | Contact |
 |---|---|
 | Email | [solomonugochukwueze@gmail.com](mailto:solomonugochukwueze@gmail.com) |
-| GitHub | [dking-hub](https://github.com/dking-hub) |
-| Portfolio | [TheKingGuyHacks](https://dking-hub.github.io/portfolio/) |
+| GitHub | [thekingguyhacks](https://github.com/thekingguyhacks) |
+| Portfolio | [TheKingGuyHacks](https://thekingguyhacks.github.io/portfolio/) |
 | LinkedIn | [Eze Solomon Ugochukwu](https://www.linkedin.com/in/solomon-ugochukwu-eze) |
 | X | [@thekingguyhacks](https://x.com/thekingguyhacks) |
 | Instagram | [@thekingguyhacks](https://www.instagram.com/thekingguyhacks) |
